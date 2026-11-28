@@ -1152,6 +1152,12 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [Our Family Album](https://ourfamilyalbum.com/black-friday/) | Private family album for photos and videos (iPhone/iPad) | 💸 **50% OFF** Premium yearly ($49.99 → $24.99), no code (Nov 27 – Dec 1) | ✅ |
 | [ScopeForge Studio](https://tolga571.github.io/black-friday-2026.html) | Offline WBS risk estimator and SOW PDF/Excel generator for freelance devs (web) | 💸 **40–60% OFF** ($4.00 → $1.60 `FIRST10` first 10, $2.40 `SCOPE40`, Nov 27 – Dec 1) | ✅ |
 
+### Techwear & Apparel
+
+| Product | Description | Deal | Status |
+|---------|-------------|------|--------|
+| [ATLAS 1](https://atlas1.co/) | Online store for techwear and cyberpunk clothing, shoes and bags, free worldwide shipping and 30-day returns (physical goods, web store) | **10% OFF** with code `BFCM2026` (through Dec 4) | ✅ |
+
 ---
 
 ## 🗓️ Retailer Event Schedules
