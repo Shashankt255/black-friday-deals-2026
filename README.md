@@ -672,6 +672,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [daisyUI](https://daisyui.com/store/) | Tailwind CSS UI component library — official templates and themes | **Up to 45% OFF** — code `BF26TZXLP` (discount drops each day) | ✅ |
 | [A1](https://www.a1.gallery/pricing) | Hand-picked gallery of real, live websites for design inspiration, with sections, full pages, fonts and colours for each site | **33% OFF** Pro yearly $72 → $48/yr, kept while subscribed, no code needed (Nov 19 – Nov 30) | ✅ |
 | [SILVER: Black & White Camera](https://apps.apple.com/app/id6813106996) | Black-and-white film camera for iPhone and iPad with six free films and a private photo journal, no subscription | ♾️ **40% OFF** SILVER Pro one-time unlock $4.99 → $2.99 (US App Store), auto-applied (Nov 26 – Dec 1) | ✅ |
+| [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings, renders from sketches and virtual staging | **35% OFF** Starter yearly, $149 instead of $228, no code needed (Nov 24 – Dec 1) | ✅ |
 
 ### SEO & Marketing
 
