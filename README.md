@@ -279,6 +279,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [refer.is](https://refer.is/pricing) | Link shortener with QR codes and click analytics | **30% OFF** all plans — code `BF2026` | ✅ |
 | [OpenComputer](https://opencomputer.dev/blog/black-friday-2026/) | Open-source cloud coding agent in Slack: give it a task, it works in its own cloud computer and opens a PR | 💸 **50% OFF** Pro ($20 → $10/mo) & Max ($200 → $100/mo) + double work minutes, no code needed — first 50 workspaces keep it 12 months (Nov 27 – Nov 30) | ✅ |
 | [Staxa](https://staxa.dev/#pricing) | Hosting for SaaS with an isolated app, database, subdomain and SSL per customer, set up from a dashboard or one API call | 💸 **50% OFF** first 3 months of Starter ($49 → $24.50/mo) or Growth ($199 → $99.50/mo) — code `STAXABF50` (Nov 27 – Nov 30) | ✅ |
+| [ProWebLook](https://proweblook.com/black-friday) | Developer verification & data API suite (WhatsApp Checker, Phone Validator, Email Verifier, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server | **30% OFF** all never-expiring one-time credit packs & subscriptions (WhatsApp 500 $9.99 → $6.99, Email 10K $29 → $20.30, Phone 10K $15 → $10.50; up to 44% off Annual) — code `BFCM2026` (Nov 29 – Dec 16) | ✅ |
 
 ## 🔒 Cybersecurity & Privacy
 
