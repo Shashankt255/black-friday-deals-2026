@@ -1160,6 +1160,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [Read My Dream](https://readmydream.com/plus) | Dream journal with AI dream readings (web) | 💸 **50% OFF** first year or month of Plus ($39.99 → $19.99/yr), no code (Nov 20 – Dec 1) | ✅ |
 | [PLANE.DEALS](https://plane.deals/black-friday) | Email alerts for cheap cash flight fares from the US airports you choose, with the bag limit on every deal | 💸 **First month free** on monthly plans (Pro $10/mo, Elite $30/mo) — code `BFMONTHFREE` · **25% OFF** the first year of annual plans (Pro $49 → $36.75, Elite $149 → $111.75) — code `BLACKFRIDAY25`; renews at the regular price (Nov 26 – Nov 30) | ✅ |
 | [Core: Interval & HIIT Timer](https://foca.work/core.html) | An interval timer for HIIT, Tabata, circuits and boxing, big, clear and easy to follow mid-workout | ♾️ Lifetime access $14.99 → $7.99 (US App Store), no code needed (Nov 27 – Dec 1) | ✅ |
+| [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/) | Western astrology from your exact birth chart (NASA JPL ephemeris): compatibility, horary, astrocartography and an AI astrologer (iPhone + Android) | **33% OFF** first year of Premium yearly ($89.99 → $59.99 iPhone, $60.29 Android), new subscribers, no code (Nov 27 – Dec 2) | ✅ |
 
 ### Kids & Family Gifts
 
