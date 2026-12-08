@@ -503,7 +503,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [Enconvo](https://enconvo.com) | Native AI assistant & agent for Mac: automates your apps, dictates, searches documents, runs cloud or local models | ♾️ **30% OFF** Lifetime $59 → $41.30 (Premium $119 → $83.30, Teams $159 → $111.30) + 30% OFF first Cloud payment, auto-applied, no code (Nov 20 – Dec 7) | ✅ |
 | [ScribeToAny](https://scribetoany.com/pricing) | Audio/video files and links to transcripts, SRT/VTT subtitles & AI summaries (~98 languages, web) | **30% OFF** first month — code `FIRST_30_OFF`, or **$20 OFF** first year — code `FIRST_20_OFF`, plus bonus minutes (Nov 17 – Nov 30) | ✅ |
 | [Narration Box](https://narrationbox.com/pricing) | AI voice generator for audiobooks & voiceovers: PDF/EPUB/DOCX to narration in 80+ languages, voice cloning, free plan | 💸 **55% OFF** first year of all annual plans, auto-applied (Nov 22 – Dec 2) | ✅ |
-| [Outlier](https://outlier.host/pricing/) | Run open AI models on your Mac offline: chat + coding agent for your own codebase | ♾️ **$16.99 one-time** through Dec 2 (then $39), auto-applied | ✅ |
+| [Outlier](https://outlier.host/pricing/) | Run open AI models on your Mac offline: chat + coding agent for your own codebase | 💸 ♾️ **50% OFF** one-time licence, $39 on the pricing page — code `HOLIDAY` (Dec 6 – Dec 31) | ✅ |
 | [CVder](https://cvder.app/pricing) | AI job application tool: tailors CV to each job posting + cover letter | 💸 **50% OFF** first payment on any Pro plan — code `BF2026` (Nov 27 – Dec 1) | ✅ |
 | [Stashkin](https://stashkin.com/) | Export ChatGPT conversations to DOCX, PDF & Markdown | 💸 **50% OFF** Pro Annual — code `BF2026` (Nov 22 – Dec 1) | ✅ |
 | [SupaYatta](https://supayatta.com/) | AI agent monitor — track what agents do on your Mac | 💸 **65% OFF** ($6.99) — code `YATTADEAL` (Nov 9 – Dec 7) | ✅ |
@@ -683,6 +683,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [A1](https://www.a1.gallery/pricing) | Hand-picked gallery of real, live websites for design inspiration, with sections, full pages, fonts and colours for each site | **33% OFF** Pro yearly $72 → $48/yr, kept while subscribed, no code needed (Nov 19 – Nov 30) | ✅ |
 | [SILVER: Black & White Camera](https://apps.apple.com/app/id6813106996) | Black-and-white film camera for iPhone and iPad with six free films and a private photo journal, no subscription | ♾️ **40% OFF** SILVER Pro one-time unlock $4.99 → $2.99 (US App Store), auto-applied (Nov 26 – Dec 1) | ✅ |
 | [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings, renders from sketches and virtual staging | **35% OFF** Starter yearly, $149 instead of $228, no code needed (Nov 24 – Dec 1) | ✅ |
+| [Crisp](https://crispvideo.app/pricing/) | Restores, denoises and upscales old video up to 4K on your own Mac or Windows PC, offline, with a timeline editor | 💸 ♾️ **50% OFF** one-time licence, $29 on the pricing page — code `HOLIDAY` (Dec 6 – Dec 31) | ✅ |
 
 ### SEO & Marketing
 
@@ -719,6 +720,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [Clothsy AI](https://clothsyai.fabricvton.com/pricing) | Virtual try-on button for Shopify and WooCommerce fashion stores | 💸 **50% OFF** the first month of any monthly plan, no code: Starter $19.99 → $9.99, Growth $49.99 → $24.99, Pro $99.99 → $49.99, Scale $199 → $99.50; yearly plans not included (Nov 23 – Nov 27) | ✅ |
 | [Quiet Winners](https://quietwinners.com/) | Monthly leaderboard of fast-growing websites making real money under the radar, with a 10,000+ word teardown of each one | **50% OFF** first month or year of Pro, no code | ✅ |
 | [Startup Buffer](https://startupbuffer.com/promote) | Startup directory with 33,000+ listings; homepage features for your product | **50% OFF** homepage features until **Dec 4**, no code; Year Pass from $149 | ✅ |
+| [Check Engine SEO](https://checkengineseo.com/pricing/) | Desktop SEO audit for Mac and Windows: 99 checks, including whether AI crawlers like GPTBot can read your site, ranked into a fix plan | 💸 ♾️ **50% OFF** one-time licence, $39 on the pricing page — code `HOLIDAY` (Dec 6 – Dec 31) | ✅ |
 
 ### Productivity & Project Management
 
