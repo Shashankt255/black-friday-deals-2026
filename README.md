@@ -806,6 +806,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [Aloud](https://aloudapp.app/black-friday/) | Native macOS app that reads selected text, PDFs, screenshots and web articles out loud | **30% OFF** — code `BF30` (Nov 27 – Dec 1) | ✅ |
 | [Exhibit](https://chatexhibit.me) | Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF | **30% OFF** — code `EXHIBITBF30` · Personal $19.99 → $13.99, Firm $59 → $41.30 (Nov 27 – Dec 1) | ✅ |
 | [Squish](https://apps.apple.com/app/apple-store/id6826825259) | Shrinks PDFs, scans and photos on iPhone and iPad to the exact size an upload form asks for, all on the device | ♾️ **40% OFF** Squish Pro one-time $4.99 → $2.99, Family $8.99 → $4.99 (US App Store), no code needed (Nov 26 – Dec 3) | ✅ |
+| [Useful Mac Apps Mega Pack](https://usefulmacapps.com/mega-pack) | Five native Mac apps for notes, offline email search, tasks, web apps in a side panel, and everyday fixes | **42% OFF** buying them separately, one-time $59.95 → $34.99, no code needed (Dec 12 – Jan 15) | ✅ |
 
 ### Automation
 
