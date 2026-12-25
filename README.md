@@ -806,6 +806,8 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [Aloud](https://aloudapp.app/black-friday/) | Native macOS app that reads selected text, PDFs, screenshots and web articles out loud | **30% OFF** — code `BF30` (Nov 27 – Dec 1) | ✅ |
 | [Exhibit](https://chatexhibit.me) | Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF | **30% OFF** — code `EXHIBITBF30` · Personal $19.99 → $13.99, Firm $59 → $41.30 (Nov 27 – Dec 1) | ✅ |
 | [Squish](https://apps.apple.com/app/apple-store/id6826825259) | Shrinks PDFs, scans and photos on iPhone and iPad to the exact size an upload form asks for, all on the device | ♾️ **40% OFF** Squish Pro one-time $4.99 → $2.99, Family $8.99 → $4.99 (US App Store), no code needed (Nov 26 – Dec 3) | ✅ |
+| [Card Lifeboat](https://cardlifeboat.com/pricing/?utm_source=shashankt255&utm_medium=deals&utm_campaign=holiday-2026) | Recovers deleted photos and files from memory cards and USB sticks on Mac or Windows · free to scan, preview and save 10 files · reading a card directly on Windows is still being tested | **27% off, only $21.17 until January 31** · one-time licence · code `NEWYEAR27` | ✅ |
+| [Grid Hound](https://gridhound.app/pricing/?utm_source=shashankt255&utm_medium=deals&utm_campaign=holiday-2026) | Plans MGRS land-navigation lanes on Mac or Windows, with true-scale USGS prints on Mac · free to start, free prints carry a small mark | **27% off, only $21.17 until January 31** · one-time licence · code `NEWYEAR27` | ✅ |
 
 ### Automation
 
