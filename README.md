@@ -237,7 +237,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [Seqora](https://seqora.app/) | Desktop database client for Mac | 💸 **50% OFF** Pro first 3 months ($5.99 → $2.99/mo) | ✅ |
 | [Plomer](https://plomer.app/) | Uptime monitoring from your Mac menu bar | **33% OFF** — code `BLACKFRIDAY2026` | ✅ |
 | [MailScope](https://mailscope.app/) | Email debugging & testing tool for Mac | **34% OFF** one-time ($29 → $19) — code `bf2026` | ✅ |
-| [Lidnight](https://lidnight.app/) | Keep MacBook awake with lid closed for AI agents & servers | 💸 **50% OFF** — code `BF50` | ✅ |
+| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-shashk) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run | **50% OFF** one-time $9.99 → $5.00 (3-Mac $14.99 → $7.50), Jan 1–16, 2027. No code needed. The discount applies automatically. | ✅ |
 | [Diffacto](https://diffacto.app/) | File & folder diff comparison tool | **40% OFF** Pro, no code needed | ✅ |
 | [KloudUtils](https://kloudutils.com/) | 55+ developer utilities in one app | **38% OFF** ($79 → $49) — code `BFCM2026_PRO` | ✅ |
 | [Captureze](https://captureze.com/) | Scheduled website screenshots with visual diff tracking | 💸 **Up to 50% OFF** all plans | ✅ |
